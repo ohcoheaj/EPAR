@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection (EPAR)</h1>
+<h1>Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection </h1>
 
 <p>
   <strong><a href="https://ohcoheaj.github.io/jaehocho.github.io/">Jaeho Cho</a>, <a href="https://jinsikbang.github.io">Jinsik Bang</a>, <a href="https://sites.google.com/view/taehwankim">Taehwan Kim</strong>
